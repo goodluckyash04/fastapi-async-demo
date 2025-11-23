@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+aioodbc
+pyjwt
+passlib[bcrypt]
+pydantic
